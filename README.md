@@ -1,1 +1,1 @@
-# bingx-new-pairs
+# mexc-new-pairs
